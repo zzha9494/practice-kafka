@@ -1,0 +1,6 @@
+# Visual Studio hidden files
+**/.vs*
+
+# Temporary files
+**/bin/
+**/obj/
